@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172e31">
+  <meta name="description" content="Explore Charleston-area property listings in Charleston, Berkeley and Dorchester counties with Charleston Reserve.">
+  <title>Charleston Reserve | Charleston Real Estate</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/site.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#listings">Skip to listings</a>
+  <header class="masthead">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="Charleston Reserve home">
+        <span class="monogram" aria-hidden="true"><span>C</span><i>R</i></span>
+        <span>Charleston Reserve</span>
+      </a>
+      <nav aria-label="Main navigation"><a href="#listings">Property listings</a></nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="/images/charleston.jpg" alt="" fetchpriority="high">
+      <div class="wrap hero-inner">
+        <div class="eyebrow hero-location">Charleston, South Carolina</div>
+        <h1 id="hero-title">Homes in the<br><em>Lowcountry.</em></h1>
+        <a class="primary-action" href="#listings">Explore listings</a>
+      </div>
+    </section>
+    <section class="catalog wrap" id="listings" aria-labelledby="catalog-title">
+      <div class="catalog-heading">
+        <div>
+          <p class="eyebrow section-kicker">The property register</p>
+          <h2 id="catalog-title">On the market</h2>
+        </div>
+        <p class="results-label" id="results-label" role="status" aria-live="polite">Loading listings…</p>
+      </div>
+      <p class="catalog-scope">Charleston, Berkeley and Dorchester counties</p>
+      <noscript><p>Please enable JavaScript to browse properties and open listing details.</p></noscript>
+      <p class="feed-note" id="feed-note" hidden></p>
+      <div class="listing-grid" id="listing-grid" aria-busy="true"></div>
+      <div class="catalog-actions">
+        <button class="outline-action" id="retry" type="button" hidden>Retry listings</button>
+        <a class="outline-action" id="first-page" href="/#listings" hidden>Browse first page</a>
+        <nav class="pagination" aria-label="Listing pages" id="pagination" hidden>
+          <button class="outline-action" id="previous" type="button">Previous page</button>
+          <span id="page-number"></span>
+          <button class="outline-action" id="next" type="button">Next page</button>
+        </nav>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span class="footer-brand">Charleston Reserve</span>
+      <div class="footer-meta"><span>Charleston, South Carolina</span><a href="/images/charleston-credit.txt">Photo credit</a></div>
+    </div>
+  </footer>
+  <dialog id="listing-dialog" aria-labelledby="detail-title">
+    <form method="dialog" class="dialog-toolbar"><button class="close-button" aria-label="Close listing details">Close <span aria-hidden="true">×</span></button></form>
+    <div id="detail-content"></div>
+  </dialog>
+</body>
+</html>
